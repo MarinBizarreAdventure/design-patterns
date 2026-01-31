@@ -1,0 +1,15 @@
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/bin/Debug/net10.0/Singelton
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/bin/Debug/net10.0/Singelton.deps.json
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/bin/Debug/net10.0/Singelton.runtimeconfig.json
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/bin/Debug/net10.0/Singelton.dll
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/bin/Debug/net10.0/Singelton.pdb
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/obj/Debug/net10.0/Singelton.GeneratedMSBuildEditorConfig.editorconfig
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/obj/Debug/net10.0/Singelton.AssemblyInfoInputs.cache
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/obj/Debug/net10.0/Singelton.AssemblyInfo.cs
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/obj/Debug/net10.0/Singelton.csproj.CoreCompileInputs.cache
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/obj/Debug/net10.0/Singelton.sourcelink.json
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/obj/Debug/net10.0/Singelton.dll
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/obj/Debug/net10.0/refint/Singelton.dll
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/obj/Debug/net10.0/Singelton.pdb
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/obj/Debug/net10.0/Singelton.genruntimeconfig.cache
+/home/marin/secrete/projects/design-patterns/creational-patterns/singleton/csharp/Singelton/obj/Debug/net10.0/ref/Singelton.dll
