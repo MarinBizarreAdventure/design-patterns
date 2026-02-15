@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Singelton")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f3206bfa5e7ac920553831938e59cfd6df9bbada")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86c716c8b6865ac2c7f394148b7558386488565c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Singelton")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Singelton")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
